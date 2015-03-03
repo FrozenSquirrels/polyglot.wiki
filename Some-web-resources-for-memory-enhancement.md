@@ -1,4 +1,5 @@
 Here is a link for how to remember things better:
+
 http://www.wikihow.com/Remember-Things-You-Study-Better 
 
 And here is another link for how to memorize things quickly: 
