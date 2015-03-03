@@ -5,6 +5,9 @@ Memory Ideas
 * http://www.lifehack.org/articles/productivity/how-memorize-things-quicker-than-other-people.html
 * Eight ways to remember anything are on this link:
 * https://www.psychologytoday.com/blog/happiness-in-world/200911/eight-ways-remember-anything
+* http://www.babbel.com/magazine/10-tips-from-an-expert
+* http://markmanson.net/foreign-language
+* http://omniglot.com/language/index.htm
 
 Memory Tests
 * A nice quiz that measures how is your memory holding up is presented here:
