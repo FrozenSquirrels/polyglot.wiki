@@ -21,7 +21,7 @@ Option 1)
 
 Option 2) 
 
-Install sourcetree from atlassian. Connect it to your github account and checkout the source code into c:\Users\<windows users>\polyglot\
+Install [sourcetree](https://www.atlassian.com/software/sourcetree/overview) from atlassian. Connect it to your github account and checkout the source code into c:\Users\<windows users>\polyglot\
 
 You can now edit file via windows via the the shared directory (http://docs.vagrantup.com/v2/synced-folders/)
 or connect via ssh and use something like vi/vim in Linux with your favorite editor.
