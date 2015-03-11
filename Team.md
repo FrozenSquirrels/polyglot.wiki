@@ -1,5 +1,5 @@
 |email|name|Primary role | secondary role|
-|______|____|_____________|_______________|
+|-----|-------|-----------|---------------|
 | dverhas@kent.edu |	David Verhas |	President |	Project Manager |
 | sshubbar@kent.edu |	Safa Shubbar |	Test Engineer |	Operations Engineer |
 | Hmuhajab@kent.edu |	Hanan Muhajab |	Software Developer |	
