@@ -25,3 +25,6 @@ Install [sourcetree](https://www.atlassian.com/software/sourcetree/overview) fro
 
 You can now edit file via windows via the the shared directory (http://docs.vagrantup.com/v2/synced-folders/)
 or connect via ssh and use something like vi/vim in Linux with your favorite editor.
+
+## ChromeDriver
+https://devblog.supportbee.com/2014/10/27/setting-up-cucumber-to-run-with-Chrome-on-Linux/
