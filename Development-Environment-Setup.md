@@ -15,7 +15,7 @@ Option 1)
     cd /vagrant
     git clone git@github.com:FrozenSquirrels/polyglot.git
     cd polyglot
-    sudo ./vagrant_setup.sh
+    ./vagrant_setup.sh
     #set your_email@exmaple.com to your github email account.
     git config --global user.email "your_email@example.com"
 
