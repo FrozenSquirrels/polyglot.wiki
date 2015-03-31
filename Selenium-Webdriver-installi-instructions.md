@@ -50,7 +50,7 @@ then
 
 `python test.py`
 
-8- A chrome window will be opened, having google home page... 
+8- A chrome window will be opened having google home page... 
 
 By this step you are sure that the selenium is installed..
 
