@@ -32,7 +32,7 @@ Until you see "Successfully installed selenium"
 
 write:
 
-`from selenium import web driver`
+`from selenium import webdriver`
 
 `driver = webdriver.Chrome()`
 
